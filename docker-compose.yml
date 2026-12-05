@@ -1,0 +1,23 @@
+services:
+  node-red:
+    image: nodered/node-red:5.0.10
+    container_name: node-red
+    restart: unless-stopped
+    ports:
+      - "11880:1880"
+    user: "1000:1000"
+    environment:
+      - "TZ=Asia/Shanghai"
+    volumes:
+      - "/Volume1/DockerAppData/node-red/data:/data"
+    healthcheck:
+      test: ["CMD-SHELL", "node /healthcheck.js || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 11880
+    protocol: http

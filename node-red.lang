@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Node-RED"
+auth = "明日晴"
+descript = "面向 TOS 7 的可视化流程自动化工具。"
+release_note = "5.0.10-1：TOS Docker 正式版。"
+important = "Apache-2.0，源码：https://github.com/node-red/node-red。 首次打开无需登录；建议在 settings.js 配置 adminAuth 保护编辑器。"
+
+[zh-hk]
+name = "Node-RED"
+auth = "明日晴"
+descript = "面向 TOS 7 的可视化流程自动化工具。"
+release_note = "5.0.10-1：TOS Docker 正式版。"
+important = "Apache-2.0，源码：https://github.com/node-red/node-red。 首次打开无需登录；建议在 settings.js 配置 adminAuth 保护编辑器。"
+
+[en-us]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[ko-kr]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[ja-jp]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[de-de]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[fr-fr]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[it-it]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[es-es]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[hu-hu]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[pl-pl]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[tr-tr]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[ru-ru]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[pt-pt]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[cs-cz]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[da-dk]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[nl-nl]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[nb-no]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[sv-se]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[el-gr]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[ro-ro]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[th-th]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[vi-vn]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[id-id]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[ar-sa]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
+
+[he-il]
+name = "Node-RED"
+auth = "明日晴"
+descript = "Visual flow automation for TOS 7."
+release_note = "5.0.10-1: TOS Docker release."
+important = "Apache-2.0 source: https://github.com/node-red/node-red. No login by default; configure adminAuth in settings.js to protect the editor."
