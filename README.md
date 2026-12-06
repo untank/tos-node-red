@@ -1,6 +1,6 @@
 # Node-RED for TOS 7 · Docker application
 
-TOS 7 Docker application package for Node-RED (package version `5.0.10-1`).
+TOS 7 Docker application package for Node-RED (package version `5.0.10-2`).
 App Center installs it through DockerEngine and runs the upstream `nodered/node-red:5.0.10` image.
 
 ## Package
