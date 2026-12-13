@@ -1,7 +1,11 @@
-# Node-RED for TOS 7 · Docker application
+# Node-RED Studio for TOS 7 · Docker application
 
-TOS 7 Docker application package for Node-RED (package version `5.0.10-2`).
-App Center installs it through DockerEngine and runs the upstream `nodered/node-red:5.0.10` image.
+TOS 7 Docker application package for Node-RED, display name **Node-RED Studio**
+(package version `5.0.10.3`). App Center installs it through DockerEngine and
+runs the upstream `nodered/node-red:5.0.10-minimal` image.
+
+The display name includes a suffix so the application can be distinguished
+from other Node-RED packages in the App Center.
 
 ## Package
 
@@ -16,9 +20,10 @@ node-red_<arch>.tar.gz
 - `application_type`: `docker`
 - `compose_project`: `node-red`
 - `depend`: `["DockerEngine"]`
+- `relation`: `["docker", "DockerEngine"]`
 - Web UI: `x-app-meta.web` port `11880`, protocol `http`
 - Web: host `11880` → container `1880`
-- Data: /Volume1/DockerAppData/node-red/data:/data
+- Data: `/Volume1/DockerAppData/node-red/data:/data`
 - Container user: `1000:1000`
 
 ## Requirements
@@ -27,6 +32,32 @@ node-red_<arch>.tar.gz
 - DockerEngine installed and enabled in App Center
 - Host port `11880` free
 
+## Security defaults
+
+- Administrator authentication is enabled by default. On first start the
+  container generates a random password and writes it to
+  `DockerAppData/node-red/data/initial_admin_password` with mode `0600`.
+  Open the app, log in as `admin`, and change the password.
+- `functionExternalModules` is disabled, so function nodes cannot install
+  arbitrary npm packages at runtime.
+- The container runs as UID/GID `1000:1000`, without privileged mode, with
+  `no-new-privileges`.
+- Memory, CPU, PID and log-size limits are configured.
+- The data directory and sensitive files are restricted to the application
+  user.
+- The web UI is plain HTTP on port `11880`. Use a TLS-terminating reverse proxy
+  before exposing it to untrusted networks.
+
+If the administrator password is lost, stop the container, remove
+`DockerAppData/node-red/data/settings.js`, and start it again. A new random
+password is generated. The existing flows are not removed.
+
+## Data
+
+Flows, settings, credentials and installed nodes are stored in
+`/Volume1/DockerAppData/node-red/data`. Back up this directory before an
+upgrade or reinstall.
+
 ## Build
 
 ```bash
@@ -34,18 +65,32 @@ node-red_<arch>.tar.gz
 ./build.sh aarch64
 ```
 
+The build produces `dist/node-red_<arch>.tar.gz` with exactly the four files
+above.
+
 ## Install
 
-Docker applications are installed by App Center from the online package; the
-local `/app/install/manual` path does not support Docker applications. For
-local functional validation, extract the package and run `docker compose up -d`.
+Docker applications are installed by App Center from the online package; manual
+installation of Docker applications is not supported. For local functional
+validation, extract the package and run:
 
-## Notes
+```bash
+docker compose up -d
+```
 
-- Apache-2.0
--  首次打开无需登录；建议在 settings.js 配置 adminAuth 保护编辑器。
-- Upstream: https://github.com/node-red/node-red
+## Privacy
 
-## License
+See [PRIVACY.md](PRIVACY.md) for data storage, retention, user rights,
+third-party services and the deletion channel.
 
-Apache-2.0. Upstream: https://github.com/node-red/node-red
+## License notices
+
+- Node-RED is Copyright OpenJS Foundation and other contributors and is
+  licensed under the Apache License 2.0.
+  Upstream: <https://github.com/node-red/node-red>
+- This TOS integration package is licensed under the Apache License 2.0. See
+  `LICENSE`.
+- The container image includes Node.js, Alpine Linux packages and other
+  third-party components under their respective licenses.
+- Node-RED and the Node-RED logo are trademarks of the OpenJS Foundation. This
+  package is an independent integration.

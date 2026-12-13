@@ -81,7 +81,7 @@ if cfg.get('compose_project') != appid:
     raise SystemExit('config.ini: compose_project must equal id')
 if cfg.get('user') != appid:
     raise SystemExit('config.ini: user must equal id')
-if not re.fullmatch(r'\d+(\.\d+){0,2}(-[0-9A-Za-z.]+)?', str(cfg.get('version', ''))):
+if not re.fullmatch(r'\d+(\.\d+){0,3}(-[0-9A-Za-z.]+)?', str(cfg.get('version', ''))):
     raise SystemExit('config.ini: version must look like 1.2.3 or 1.2.3-1')
 if not isinstance(cfg.get('category'), list) or not cfg['category']:
     raise SystemExit('config.ini: category must be a non-empty list')
@@ -99,6 +99,8 @@ if raw.startswith(b'\xef\xbb\xbf'):
     raise SystemExit('app.lang: UTF-8 BOM is not allowed')
 if b'\r\n' in raw:
     raise SystemExit('app.lang: CRLF is not allowed')
+if b';' in raw:
+    raise SystemExit('app.lang: semicolon (;) is not allowed')
 cp = configparser.ConfigParser(interpolation=None, strict=False)
 cp.read_string(raw.decode('utf-8'))
 expected = ['zh-cn','zh-hk','en-us','ko-kr','ja-jp','de-de','fr-fr','it-it',
