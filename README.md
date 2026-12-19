@@ -1,8 +1,8 @@
 # Node-RED Studio for TOS 7 · Docker application
 
 TOS 7 Docker application package for Node-RED, display name **Node-RED Studio**
-(package version `5.0.10.3`). App Center installs it through DockerEngine and
-runs the upstream `nodered/node-red:5.0.10-minimal` image.
+(package version `5.0.12.1`). App Center installs it through DockerEngine and
+runs the upstream `nodered/node-red:5.0.12-minimal` image.
 
 The display name includes a suffix so the application can be distinguished
 from other Node-RED packages in the App Center.
@@ -80,8 +80,11 @@ docker compose up -d
 
 ## Privacy
 
-See [PRIVACY.md](PRIVACY.md) for data storage, retention, user rights,
-third-party services and the deletion channel.
+See [PRIVACY.md](PRIVACY.md) for data storage, retention, user rights, security
+measures, third-party services and the deletion channel. The third-party
+disclosure lists the endpoints contacted, the data sent and the destination or
+region of transfer for Docker Hub, the npm registry, the Node-RED flow library
+and user-configured endpoints. The package sends no telemetry.
 
 ## License notices
 

@@ -1,6 +1,6 @@
 # Node-RED Studio Privacy Policy
 
-Effective date: 2026-12-13
+Effective date: 2026-12-19
 
 This privacy policy describes the TOS 7 application package **Node-RED Studio**
 (`node-red`). It covers the integration files in this repository and the
@@ -9,7 +9,7 @@ project; its own documentation and privacy practices also apply.
 
 ## 1. Scope
 
-The application package installs the upstream `nodered/node-red:5.0.10-minimal`
+The application package installs the upstream `nodered/node-red:5.0.12-minimal`
 image and runs it as a non-root container. The package itself does not operate a
 remote service, does not create an account, and does not send telemetry.
 
@@ -76,18 +76,22 @@ stored in flows, and any external services those flows call.
 
 ## 6. Third-party services and API disclosure
 
-The package does not call third-party APIs by default and does not send
-telemetry. The following interactions can occur when the user uses Node-RED
-features:
+The package itself does not call third-party APIs by default and does not send
+telemetry. The following interactions can occur when DockerEngine installs the
+package or when the user uses Node-RED features. They are listed here with the
+endpoint contacted, the data sent and the destination or region of transfer:
 
-| Service | When it is contacted | Data involved |
-|---|---|---|
-| Docker Hub (`registry-1.docker.io`) | Container image pull or update | Standard registry request metadata |
-| npm registry (`registry.npmjs.org`) | User opens the palette manager or installs a node | Package names and standard HTTP request metadata |
-| Node-RED flow library (`flows.nodered.org`) | User browses or imports flows | Flow search terms and standard HTTP request metadata |
-| User-configured endpoints | A flow or node contacts an external service | Defined by the flow or node the user installs |
+| Service / endpoint | When it is contacted | Data sent | Destination / region |
+|---|---|---|---|
+| Docker Hub: `registry-1.docker.io`, `auth.docker.io`, `production.cloudflare.docker.com` | Container image pull when the package is installed or recreated by DockerEngine | Standard registry request metadata (for example IP address, user agent and requested image tag) | Docker Hub infrastructure and global CDN; region depends on the user's network |
+| npm registry: `registry.npmjs.org` | The user opens the palette manager, searches for nodes, checks node updates or installs or removes a node | Search terms, package names and versions, and standard HTTP request metadata (IP address, user agent); npm authentication token only if the user configures one | npm registry infrastructure (public registry, global CDN); region depends on the user's network |
+| Node-RED flow library: `flows.nodered.org` | The user browses, searches for or imports a flow through the editor | Flow search terms, requested flow identifiers, and standard HTTP request metadata (IP address, user agent) | OpenJS Foundation hosted service (global); region depends on the user's network |
+| Endpoints configured by the user in flows or nodes | A flow or installed node makes a request to an external service | Defined by the flow, node and credentials the user installs or configures | Chosen by the user in the flow/node configuration; not controlled by this package |
 
-No data is sent to the publisher. Node-RED core does not include telemetry.
+No third-party API is called during normal container start-up unless the user
+opens the palette manager, imports a flow or deploys a flow that contacts an
+external service. No data is sent to the publisher. Node-RED core does not
+include telemetry or analytics.
 
 ## 7. Data sharing
 

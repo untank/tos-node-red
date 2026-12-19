@@ -1,207 +1,207 @@
 [zh-cn]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED 是面向事件驱动应用的低代码编程工具。它在浏览器中提供拖拽式流程编辑器，把各类节点连接成自动化流程，并在 Node.js 运行时执行。可以从节点库安装扩展、用函数节点编写 JavaScript、导入导出流程，把 MQTT、HTTP、定时任务与 NAS 服务连接起来。流程、设置与已安装节点保存在应用数据目录。"
-release_note = "安全与打包更新：默认启用管理员登录，关闭函数节点的外部 npm 模块，增加资源限制与日志轮转，收紧数据目录权限，并补充隐私政策。上游 Node-RED 仍为 5.0.10。"
+release_note = "上游升级与披露更新：Node-RED 镜像升级到最新 5.0.12-minimal（Node.js 运行时与 Alpine 基础包已刷新），以修复高危组件漏洞。在隐私政策中补充第三方 API 披露，列出访问端点、发送的数据与传输目的地区域，并说明默认不发送遥测。安全默认配置与数据路径保持一致。"
 important = "需要 DockerEngine（缺失时应用中心会自动安装）。首次启动会生成随机管理员密码，保存在 DockerAppData/node-red/data/initial_admin_password（0600），打开应用后用 admin 登录，并请尽快修改密码。数据、流程与节点模块保存在 DockerAppData/node-red/data，需 UID 1000 可写，升级或重装前请备份。Web 端口为 11880，界面为纯 HTTP，暴露公网前请配置带 TLS 的反向代理。函数节点的外部 npm 模块默认关闭。"
 
 [zh-hk]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED 是面向事件驅動應用程式的低程式碼程式設計工具。它在瀏覽器中提供拖放式流程編輯器，把各類節點連接成自動化流程，並在 Node.js 執行環境中執行。可以從節點庫安裝擴充、用函式節點撰寫 JavaScript、匯入匯出流程，把 MQTT、HTTP、定時任務與 NAS 服務連接起來。流程、設定與已安裝節點儲存在應用資料目錄。"
-release_note = "安全與打包更新：預設啟用管理員登入，關閉函式節點的外部 npm 模組，增加資源限制與日誌輪轉，收緊資料目錄權限，並補充隱私政策。上游 Node-RED 仍為 5.0.10。"
+release_note = "上游升級與披露更新：Node-RED 映像升級到最新 5.0.12-minimal（Node.js 執行環境與 Alpine 基礎套件已刷新），以修復高危元件漏洞。在隱私政策中補充第三方 API 披露，列出存取端點、傳送的資料與傳輸目的地位區，並說明預設不傳送遙測。安全預設設定與資料路徑保持一致。"
 important = "需要 DockerEngine（缺失時應用中心會自動安裝）。首次啟動會產生隨機管理員密碼，儲存在 DockerAppData/node-red/data/initial_admin_password（0600），開啟應用後用 admin 登入，並請盡快修改密碼。資料、流程與節點模組儲存在 DockerAppData/node-red/data，需 UID 1000 可寫，升級或重新安裝前請備份。Web 連接埠為 11880，介面為純 HTTP，暴露公網前請設定帶 TLS 的反向代理。函式節點的外部 npm 模組預設關閉。"
 
 [en-us]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [ko-kr]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [ja-jp]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [de-de]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [fr-fr]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [it-it]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [es-es]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [hu-hu]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [pl-pl]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [tr-tr]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [ru-ru]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [pt-pt]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [cs-cz]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [da-dk]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [nl-nl]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [nb-no]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [sv-se]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [el-gr]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [ro-ro]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [th-th]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [vi-vn]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [id-id]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [ar-sa]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
 
 [he-il]
 name = "Node-RED Studio"
 auth = "Lesmor"
-version = "5.0.10.3"
+version = "5.0.12.1"
 descript = "Node-RED is a low-code programming tool for event-driven applications. Its browser-based editor lets you wire nodes into flows that run on a Node.js runtime, connecting MQTT, HTTP, schedules, databases and NAS services without writing a full application. You can install extra nodes from the palette, add JavaScript in function nodes, and import or export flows as JSON. Flows, settings and installed nodes are stored in the application data directory."
-release_note = "Security and packaging update: enabled admin authentication by default, disabled external npm modules in function nodes, added resource limits and log rotation, tightened data permissions, and added a privacy policy. Upstream Node-RED remains 5.0.10."
+release_note = "Upstream upgrade and disclosure update: upgraded the Node-RED image to the latest 5.0.12-minimal (refreshed Node.js runtime and Alpine base packages) to address high-severity component vulnerabilities. Expanded the third-party API disclosure in PRIVACY.md with the endpoints contacted, data sent and destination/region of transfer, and confirmed that no telemetry is sent by default. Security defaults and data paths are unchanged."
 important = "DockerEngine required. A random admin password is generated on first start and stored in DockerAppData/node-red/data/initial_admin_password (0600)；open the app and log in as admin. Change the password after first login. The data directory must be writable by UID 1000；back it up before upgrade. Web 11880, plain HTTP；use a TLS reverse proxy before exposing it to the internet. External npm modules in function nodes are disabled by default."
